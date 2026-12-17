@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mobitru-ai-hub",
+  "owner": {
+    "name": "Mobitru"
+  },
+  "metadata": {
+    "description": "AI plugins, skills and tools for the Mobitru platform"
+  },
+  "plugins": []
+}

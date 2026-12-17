@@ -1,0 +1,8 @@
+{
+  "name": "plugin-name",
+  "description": "One-sentence description of what this plugin does",
+  "version": "0.1.0",
+  "author": { "name": "Mobitru" },
+  "license": "Apache-2.0",
+  "keywords": ["mobitru"]
+}
