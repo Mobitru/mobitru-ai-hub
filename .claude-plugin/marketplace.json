@@ -7,5 +7,16 @@
   "metadata": {
     "description": "AI plugins, skills and tools for the Mobitru platform"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "mobitru-mobile-cli",
+      "source": "./plugins/mobitru-mobile-cli",
+      "description": "Automate mobile testing on Mobitru cloud real Android and iOS devices via mobitru-mobile-cli"
+    },
+    {
+      "name": "mobitru-playwright-cli",
+      "source": "./plugins/mobitru-playwright-cli",
+      "description": "Automate web browser testing on Mobitru cloud Chromium, Firefox, and WebKit via mobitru-playwright-cli"
+    }
+  ]
 }

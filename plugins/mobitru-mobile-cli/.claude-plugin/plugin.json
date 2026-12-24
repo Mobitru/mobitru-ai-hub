@@ -1,0 +1,8 @@
+{
+  "name": "mobitru-mobile-cli",
+  "description": "Automate mobile testing on Mobitru cloud real Android and iOS devices via mobitru-mobile-cli",
+  "version": "1.2.0",
+  "author": { "name": "Mobitru" },
+  "license": "Apache-2.0",
+  "keywords": ["mobitru", "mobile", "android", "ios", "appium", "cli"]
+}
