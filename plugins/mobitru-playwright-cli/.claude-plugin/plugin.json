@@ -1,0 +1,8 @@
+{
+  "name": "mobitru-playwright-cli",
+  "description": "Automate web browser testing on Mobitru cloud Chromium, Firefox, and WebKit via mobitru-playwright-cli",
+  "version": "2.0.0",
+  "author": { "name": "Mobitru" },
+  "license": "Apache-2.0",
+  "keywords": ["mobitru", "playwright", "browser", "web", "cli"]
+}

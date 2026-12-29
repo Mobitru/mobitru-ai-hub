@@ -13,7 +13,8 @@ Public marketplace of AI plugins and skills for [Mobitru](https://mobitru.com).
 
 | Plugin | Description |
 |--------|-------------|
-| _none yet_ | |
+| [mobitru-mobile-cli](plugins/mobitru-mobile-cli) | Automate mobile testing on Mobitru cloud real Android and iOS devices via `mobitru-mobile-cli` |
+| [mobitru-playwright-cli](plugins/mobitru-playwright-cli) | Automate web browser testing on Mobitru cloud Chromium, Firefox, and WebKit via `mobitru-playwright-cli` |
 
 ## Other agents
 
